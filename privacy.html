@@ -14,6 +14,19 @@
   .muted{color:#888;font-size:.85em;}
   hr{border:none;border-top:1px solid #ddd;margin:2.4em 0;}
   code{background:#eee;padding:1px 4px;border-radius:3px;}
+  /* other-apps-css:start（Subscope-site の site_parts.py の .oapps を写した。色だけこのサイトの緑） */
+  .oapps{margin:2.2em 0 0;padding:0}
+  .oapps h2{font-size:1em;margin:0 0 10px;color:#6a6c75;font-weight:700;border:0;padding:0}
+  .oapps ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .oapps a{display:flex;gap:12px;align-items:center;padding:12px 14px;border:1px solid #e3e7dc;border-radius:14px;
+    background:#fff;color:#222;text-decoration:none;height:100%;box-sizing:border-box;margin:0}
+  .oapps a:hover{border-color:#3a6a28}
+  .oapps img{width:56px;height:56px;border-radius:13px;flex:none}
+  .oapps b{display:block;font-size:.98em;line-height:1.4}
+  .oapps span{display:block;font-size:.84em;line-height:1.5;color:#6a6c75}
+  .oapps span.en{font-size:.78em}
+  @media (max-width:600px){ .oapps ul{grid-template-columns:1fr} }
+  /* other-apps-css:end */
 </style>
 </head>
 <body>
@@ -94,5 +107,15 @@
 
 <h3>7. Contact</h3>
 <p>For questions, contact: <code><a href="mailto:harvestworld.ksjfapp@gmail.com">harvestworld.ksjfapp@gmail.com</a></code></p>
+
+  <!-- other-apps:start（作品を足す・一言を直す時は、正の Subscope-site/site_parts.py の OTHER_APPS に合わせる。ct=cross-harvest-site） -->
+  <section class="oapps" aria-label="同じ作者のほかの作品">
+    <h2>同じ作者のほかの作品（iPhone） / More apps from the same developer</h2>
+    <ul>
+      <li><a href="https://apps.apple.com/app/id6813067839?pt=129017883&amp;ct=cross-harvest-site&amp;mt=8"><img src="./apps/matsuri-knockdown.png" alt="" width="56" height="56" loading="lazy"><div><b>祭りノックダウン</b><span>縁日の射的で、景品をぜんぶ倒す物理パズル。</span><span class="en" lang="en">Matsuri Knockdown — Knock every prize off the shelf at a Japanese festival stall.</span></div></a></li>
+      <li><a href="https://apps.apple.com/app/id6785280296?pt=129017883&amp;ct=cross-harvest-site&amp;mt=8"><img src="./apps/subscope.png" alt="" width="56" height="56" loading="lazy"><div><b>Subscope</b><span>サブスクと固定費を、ひと目で管理。</span><span class="en" lang="en">Subscope — Track every subscription and fixed cost at a glance.</span></div></a></li>
+    </ul>
+  </section>
+  <!-- other-apps:end -->
 </body>
 </html>
