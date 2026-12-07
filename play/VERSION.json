@@ -1,0 +1,15 @@
+{
+  "app_version": "16.3",
+  "app_commit": "3e990d1fe17ebe718e5714571771cf9d9f6f45ea",
+  "app_commit_date": "2026-12-05T11:54:41+09:00",
+  "app_ref": "origin/main",
+  "skipped": [
+    "autoplay.js",
+    "apps/"
+  ],
+  "files": [
+    "i18n.js",
+    "icon.svg",
+    "index.html"
+  ]
+}

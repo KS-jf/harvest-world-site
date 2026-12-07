@@ -23,6 +23,8 @@
   ul{padding-left:1.2em}
   .store{display:inline-block;margin:14px 0 4px;padding:10px 20px;border-radius:10px;background:#111;color:#fff;
     text-decoration:none;font-weight:600}
+  .cta{display:flex;flex-wrap:wrap;gap:0 8px}
+  .store.play{background:#3a6a28}
   .muted{color:#888;font-size:.85em}
   [hidden]{display:none!important}
   /* other-apps-css:start（Subscope-site の site_parts.py の .oapps を写した。色だけこのサイトの緑） */
@@ -65,8 +67,12 @@
     <li>ひとつの農場を育てきると、手描きの新しい世界へ進めます。</li>
   </ul>
 
-  <a class="store" href="https://apps.apple.com/app/id6778652330">App Store で見る</a>
-  <p class="muted">iPhone 向け・基本無料（任意のリワード広告・App内課金あり）</p>
+  <div class="cta">
+    <a class="store" href="https://apps.apple.com/app/id6778652330">App Store で見る</a>
+    <a class="store play" href="./play/?lang=ja">ブラウザで試す</a>
+  </div>
+  <p class="muted">iPhone 向け・基本無料（任意のリワード広告・App内課金あり）<br>
+    ブラウザの体験版はワールド2まで遊べます（登録不要・広告なし。体験版のデータはアプリへ引き継がれません）。</p>
 
   <h2>サポート・お問い合わせ</h2>
   <p>不具合のご報告やご質問は、メールでお寄せください。<br>
@@ -104,8 +110,12 @@
     <li>Finish a farm and move on to a brand-new hand-drawn world.</li>
   </ul>
 
-  <a class="store" href="https://apps.apple.com/app/id6778652330">View on the App Store</a>
-  <p class="muted">For iPhone. Free to play, with optional rewarded ads and optional in-app purchases.</p>
+  <div class="cta">
+    <a class="store" href="https://apps.apple.com/app/id6778652330">View on the App Store</a>
+    <a class="store play" href="./play/?lang=en">Play in your browser</a>
+  </div>
+  <p class="muted">For iPhone. Free to play, with optional rewarded ads and optional in-app purchases.<br>
+    The browser demo covers the first two worlds. No sign-up, no ads. Demo progress does not carry over to the app.</p>
 
   <h2>Support and contact</h2>
   <p>For bug reports or questions, please email us.<br>
