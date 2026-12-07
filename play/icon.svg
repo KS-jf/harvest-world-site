@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#54aee2"/>
+      <stop offset="1" stop-color="#bde7f6"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6aa63e"/>
+      <stop offset="1" stop-color="#4a7528"/>
+    </linearGradient>
+    <linearGradient id="goldB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe14d"/>
+      <stop offset="1" stop-color="#e7b41c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#sky)"/>
+
+  <g transform="translate(225 245)">
+    <g stroke="#ffe49a" stroke-width="20" stroke-linecap="round" opacity="0.9">
+      <line x1="0" y1="-150" x2="0" y2="-186"/>
+      <line x1="106" y1="-106" x2="132" y2="-132"/>
+      <line x1="150" y1="0" x2="186" y2="0"/>
+      <line x1="106" y1="106" x2="132" y2="132"/>
+      <line x1="0" y1="150" x2="0" y2="186"/>
+      <line x1="-106" y1="106" x2="-132" y2="132"/>
+      <line x1="-150" y1="0" x2="-186" y2="0"/>
+      <line x1="-106" y1="-106" x2="-132" y2="-132"/>
+    </g>
+    <circle cx="0" cy="0" r="112" fill="#fff1ad"/>
+    <circle cx="0" cy="0" r="112" fill="none" stroke="#ffdf78" stroke-width="6" opacity="0.7"/>
+  </g>
+
+  <g transform="translate(770 235)">
+    <ellipse cx="0" cy="0" rx="92" ry="46" fill="#ffffff"/>
+    <circle cx="-48" cy="6" r="40" fill="#ffffff"/>
+    <circle cx="42" cy="2" r="50" fill="#ffffff"/>
+    <circle cx="0" cy="-24" r="46" fill="#ffffff"/>
+    <ellipse cx="0" cy="22" rx="94" ry="24" fill="#e7f3fb"/>
+  </g>
+  <g transform="translate(330 430) scale(0.62)">
+    <ellipse cx="0" cy="0" rx="92" ry="46" fill="#ffffff"/>
+    <circle cx="-48" cy="6" r="40" fill="#ffffff"/>
+    <circle cx="42" cy="2" r="50" fill="#ffffff"/>
+    <circle cx="0" cy="-24" r="46" fill="#ffffff"/>
+    <ellipse cx="0" cy="22" rx="94" ry="24" fill="#e7f3fb"/>
+  </g>
+
+  <ellipse cx="240" cy="702" rx="330" ry="122" fill="#5f9c38"/>
+  <ellipse cx="840" cy="712" rx="350" ry="132" fill="#6aa840"/>
+
+  <path d="M0 642 Q256 604 512 624 Q768 646 1024 612 L1024 1024 L0 1024 Z" fill="url(#ground)"/>
+  <path d="M0 642 Q256 604 512 624 Q768 646 1024 612 L1024 660 Q768 690 512 668 Q256 648 0 686 Z" fill="#76b048" opacity="0.5"/>
+
+  <g stroke="#2f5418" stroke-width="14" stroke-linecap="round" fill="none">
+    <g transform="translate(150 884)"><path d="M0 0 L-26 -52 M0 0 L0 -64 M0 0 L26 -52"/></g>
+    <g transform="translate(884 902)"><path d="M0 0 L-26 -52 M0 0 L0 -64 M0 0 L26 -52"/></g>
+  </g>
+  <g>
+    <circle cx="250" cy="950" r="14" fill="#f0e060"/>
+    <circle cx="792" cy="980" r="14" fill="#f4f4e4"/>
+    <circle cx="600" cy="935" r="12" fill="#ee90b8"/>
+  </g>
+
+  <ellipse cx="512" cy="828" rx="252" ry="46" fill="#1a2e0a" opacity="0.20"/>
+
+  <g transform="translate(512 596) scale(1.4)">
+    <g stroke="#6f4f24" stroke-width="26" stroke-linecap="round">
+      <line x1="0" y1="150" x2="-128" y2="-92"/>
+      <line x1="0" y1="150" x2="-66" y2="-148"/>
+      <line x1="0" y1="150" x2="0" y2="-172"/>
+      <line x1="0" y1="150" x2="66" y2="-148"/>
+      <line x1="0" y1="150" x2="128" y2="-92"/>
+    </g>
+    <g stroke="#c8a31f" stroke-width="16" stroke-linecap="round">
+      <line x1="0" y1="150" x2="-128" y2="-92"/>
+      <line x1="0" y1="150" x2="-66" y2="-148"/>
+      <line x1="0" y1="150" x2="0" y2="-172"/>
+      <line x1="0" y1="150" x2="66" y2="-148"/>
+      <line x1="0" y1="150" x2="128" y2="-92"/>
+    </g>
+    <g fill="url(#goldB)" stroke="#6f4f24" stroke-width="9.5">
+      <g transform="translate(-128 -92) rotate(-30)"><ellipse cx="0" cy="-58" rx="40" ry="86"/></g>
+      <g transform="translate(-66 -148) rotate(-15)"><ellipse cx="0" cy="-60" rx="40" ry="90"/></g>
+      <g transform="translate(0 -172)"><ellipse cx="0" cy="-64" rx="43" ry="97"/></g>
+      <g transform="translate(66 -148) rotate(15)"><ellipse cx="0" cy="-60" rx="40" ry="90"/></g>
+      <g transform="translate(128 -92) rotate(30)"><ellipse cx="0" cy="-58" rx="40" ry="86"/></g>
+    </g>
+    <g stroke="#a07c14" stroke-width="7" opacity="0.7">
+      <g transform="translate(0 -172)"><line x1="0" y1="-145" x2="0" y2="18"/></g>
+      <g transform="translate(-66 -148) rotate(-15)"><line x1="0" y1="-132" x2="0" y2="0"/></g>
+      <g transform="translate(66 -148) rotate(15)"><line x1="0" y1="-132" x2="0" y2="0"/></g>
+    </g>
+    <g fill="#fff" opacity="0.36">
+      <g transform="translate(0 -172)"><ellipse cx="-14" cy="-110" rx="11" ry="26"/></g>
+      <g transform="translate(-66 -148) rotate(-15)"><ellipse cx="-12" cy="-100" rx="9" ry="22"/></g>
+      <g transform="translate(128 -92) rotate(30)"><ellipse cx="-12" cy="-96" rx="8" ry="20"/></g>
+    </g>
+    <rect x="-66" y="120" width="132" height="62" rx="20" fill="#c8761e" stroke="#6f4f24" stroke-width="9.5"/>
+    <rect x="-50" y="131" width="100" height="14" rx="7" fill="#ffdf9e" opacity="0.55"/>
+  </g>
+</svg>
