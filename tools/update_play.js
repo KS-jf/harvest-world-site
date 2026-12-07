@@ -30,6 +30,13 @@ const SKIP = [
   'apps/',       // 「同じ作者のほかの作品」のカードの絵。体験版はカードを出さない
 ];
 
+// 写してよい物(www/ からの相対パス)。SKIP にもここにも無いファイルが www/ に増えていたら止まる
+// (公開のリポジトリなので、知らない物を黙って公開しない。増えた物を見てから、どちらかに足す)
+const ALLOW = ['index.html', 'i18n.js', 'icon.svg'];
+// 書き換えた後の index.html に出てきてよい https:// のホスト。ほかのホストや Apps Script の URL が
+// 残っていたら止まる(アプリ側に別名の送信先が増えた時に、気付かずに公開しないため)
+const HOSTS_OK = ['apps.apple.com', 'itunes.apple.com', 'eco.mtk.nao.ac.jp', 'ks-jf.github.io'];
+
 function die(msg) { console.error('中止: ' + msg); process.exit(1); }
 function run(cmd, args, opt) {
   const r = spawnSync(cmd, args, Object.assign({ encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }, opt || {}));
@@ -87,10 +94,17 @@ try {
   html = replaceOnce(html, /<title>[^<]*<\/title>/, head, '<title>');
   const mv = html.match(/^const APP_VERSION = '([^']+)';/m);
   if (!mv) die('APP_VERSION が見つかりません');
+  // 外向きの URL の検査(置く前)
+  if (/script\.google/i.test(html)) die('書き換えた後の index.html に script.google が残っています(送信先の書き方が変わった？)');
+  const hosts = Array.from(new Set((html.match(/https?:\/\/[A-Za-z0-9.-]+/g) || []).map(u => u.replace(/^https?:\/\//, '').toLowerCase())));
+  const badHosts = hosts.filter(h => !HOSTS_OK.includes(h));
+  if (badHosts.length) die('index.html に知らないホストの URL があります: ' + badHosts.join(', ') + '\n  公開してよい物か確かめてから、台本の HOSTS_OK に足すか、空にする書き換えを足す');
 
   // 2. play/ を空にして写す
   const skip = (rel) => SKIP.some(s => s.endsWith('/') ? rel.startsWith(s) : rel === s);
   const files = listFiles(www, '').filter(rel => !skip(rel));
+  const unknown = files.filter(rel => !ALLOW.includes(rel));
+  if (unknown.length) die('www/ に知らないファイルがあります: ' + unknown.join(', ') + '\n  公開してよい物か確かめてから、台本の ALLOW か SKIP に足す');
   for (const need of ['index.html', 'i18n.js', 'icon.svg']) if (!files.includes(need)) die('www/' + need + ' がありません');
   fs.rmSync(PLAY, { recursive: true, force: true });
   let bytes = 0;
